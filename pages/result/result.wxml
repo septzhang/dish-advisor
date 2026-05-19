@@ -1,0 +1,101 @@
+<!-- pages/result/result.wxml -->
+<view class="page-container">
+  <!-- 标题 -->
+  <view class="result-header">
+    <text class="result-emoji">🎉</text>
+    <text class="result-title">{{totalPeople}}人聚餐建议</text>
+    <text class="result-subtitle">可手动微调各类菜品数量</text>
+  </view>
+
+  <!-- 菜品调整卡片 -->
+  <view class="dish-card-row">
+    <dish-card
+      emoji="🥩"
+      label="荤菜"
+      count="{{meatDishes}}"
+      minCount="{{1}}"
+      color="#FF6B35"
+      bgColor="#FFF3E0"
+      bind:change="onMeatChange"
+    />
+    <dish-card
+      emoji="🥦"
+      label="素菜"
+      count="{{vegDishes}}"
+      minCount="{{0}}"
+      color="#4CAF50"
+      bgColor="#E8F5E9"
+      bind:change="onVegChange"
+    />
+  </view>
+
+  <view class="dish-card-row">
+    <dish-card
+      wx:if="{{hardDishes > 0 || meatDishes >= 3}}"
+      emoji="🍖"
+      label="硬菜"
+      count="{{hardDishes}}"
+      minCount="{{0}}"
+      color="#D84315"
+      bgColor="#FBE9E7"
+      bind:change="onHardChange"
+    />
+    <dish-card
+      wx:if="{{soupDishes > 0}}"
+      emoji="🍲"
+      label="汤菜"
+      count="{{soupDishes}}"
+      minCount="{{0}}"
+      color="#1565C0"
+      bgColor="#E3F2FD"
+      bind:change="onSoupChange"
+    />
+  </view>
+
+  <view class="dish-card-row">
+    <dish-card
+      wx:if="{{desserts > 0}}"
+      emoji="🍮"
+      label="甜品"
+      count="{{desserts}}"
+      minCount="{{0}}"
+      color="#AD1457"
+      bgColor="#FCE4EC"
+      bind:change="onDessertChange"
+    />
+    <dish-card
+      wx:if="{{friedDishes > 0}}"
+      emoji="🍤"
+      label="油炸"
+      count="{{friedDishes}}"
+      minCount="{{0}}"
+      color="#E65100"
+      bgColor="#FFF3E0"
+      bind:change="onFriedChange"
+    />
+    <dish-card
+      wx:if="{{coldDishes > 0}}"
+      emoji="🥗"
+      label="凉菜"
+      count="{{coldDishes}}"
+      minCount="{{0}}"
+      color="#2E7D32"
+      bgColor="#E8F5E9"
+      bind:change="onColdChange"
+    />
+  </view>
+
+  <!-- 提示列表 -->
+  <view class="tips-section" wx:if="{{result.tips.length > 0}}">
+    <view class="tips-title">💡 温馨提示</view>
+    <view class="tip-item" wx:for="{{result.tips}}" wx:key="index">
+      <text>{{item}}</text>
+    </view>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="btn-area">
+    <button class="btn-secondary" bindtap="onRecalculate">重新计算</button>
+    <button class="btn-primary" bindtap="onConfirm" style="margin-top:16rpx">确认并预览</button>
+  </view>
+</view>

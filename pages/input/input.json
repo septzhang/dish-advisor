@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "填写聚餐信息",
+  "usingComponents": {
+    "slider-number": "/components/slider-number/slider-number"
+  }
+}

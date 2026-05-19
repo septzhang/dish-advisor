@@ -1,0 +1,73 @@
+<!-- pages/input/input.wxml -->
+<view class="page-container">
+  <!-- 场景标签 -->
+  <view class="scene-tag">
+    <text class="scene-tag-icon">{{sceneIcon}}</text>
+    <text class="scene-tag-text">{{sceneTitle}}</text>
+  </view>
+
+  <!-- 总人数 -->
+  <slider-number
+    label="总人数"
+    icon="👥"
+    value="{{totalPeople}}"
+    min="{{1}}"
+    max="{{50}}"
+    unit="人"
+    bind:change="onTotalChange"
+  />
+
+  <!-- 女生数 -->
+  <slider-number
+    label="女生数量"
+    icon="👩"
+    value="{{females}}"
+    min="{{0}}"
+    max="{{totalPeople}}"
+    unit="人"
+    bind:change="onFemaleChange"
+  />
+
+  <!-- 小孩数 -->
+  <slider-number
+    label="小孩数量"
+    icon="👶"
+    value="{{children}}"
+    min="{{0}}"
+    max="{{20}}"
+    unit="人"
+    bind:change="onChildrenChange"
+  />
+
+  <!-- 老人数 -->
+  <slider-number
+    label="老人数量"
+    icon="👴"
+    value="{{elders}}"
+    min="{{0}}"
+    max="{{20}}"
+    unit="人"
+    bind:change="onEldersChange"
+  />
+
+  <!-- 酒局开关 -->
+  <view class="drinking-switch">
+    <view class="drinking-left">
+      <text class="drinking-icon">🍺</text>
+      <view class="drinking-info">
+        <text class="drinking-label">今天奔着喝酒去的</text>
+        <text class="drinking-desc">开启后将增加凉菜建议</text>
+      </view>
+    </view>
+    <switch
+      checked="{{isDrinking}}"
+      bindchange="onDrinkingChange"
+      color="#FF6B35"
+    />
+  </view>
+
+  <!-- 生成按钮 -->
+  <view class="btn-area">
+    <button class="btn-primary" bindtap="onGenerate">生成点菜建议</button>
+  </view>
+</view>

@@ -1,0 +1,34 @@
+<!-- pages/confirm/confirm.wxml -->
+<view class="page-container">
+  <!-- 标题 -->
+  <view class="confirm-header">
+    <text class="confirm-emoji">✅</text>
+    <text class="confirm-title">点菜方案已生成</text>
+    <text class="confirm-subtitle">可切换格式后一键复制</text>
+  </view>
+
+  <!-- 格式切换 -->
+  <view class="mode-switch">
+    <view
+      class="mode-btn {{currentMode === 'simple' ? 'active' : ''}}"
+      bindtap="onSwitchMode"
+      wx:if="{{currentMode === 'detail'}}"
+    >切换简洁版</view>
+    <view
+      class="mode-btn {{currentMode === 'detail' ? 'active' : ''}}"
+      bindtap="onSwitchMode"
+      wx:if="{{currentMode === 'simple'}}"
+    >切换详细版</view>
+  </view>
+
+  <!-- 文字预览区 -->
+  <view class="preview-box">
+    <text class="preview-text" user-select>{{displayText}}</text>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="btn-area">
+    <button class="btn-primary" bindtap="onCopy">📋 一键复制结果</button>
+    <button class="btn-secondary" bindtap="onRecalculate" style="margin-top:16rpx">重新计算</button>
+  </view>
+</view>

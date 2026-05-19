@@ -1,0 +1,43 @@
+<!-- pages/home/home.wxml -->
+<view class="page-container">
+  <!-- 顶部标题 -->
+  <view class="hero">
+    <text class="hero-emoji">🍽️</text>
+    <text class="hero-title">点菜助手</text>
+    <text class="hero-subtitle">再也不怕点菜犯难</text>
+  </view>
+
+  <!-- 三大场景入口 -->
+  <view class="section-title">选择你的场景</view>
+  <view class="scene-list">
+    <view
+      class="scene-card"
+      wx:for="{{scenes}}"
+      wx:key="key"
+      data-scene="{{item.key}}"
+      bindtap="onSceneSelect"
+      hover-class="scene-card-hover"
+    >
+      <view class="scene-icon-wrap" style="background:{{item.color}}20">
+        <text class="scene-icon">{{item.icon}}</text>
+      </view>
+      <view class="scene-info">
+        <text class="scene-title">{{item.title}}</text>
+        <text class="scene-desc">{{item.desc}}</text>
+      </view>
+      <text class="scene-arrow">›</text>
+    </view>
+  </view>
+
+  <!-- 规则说明入口 -->
+  <view class="rules-entry" bindtap="onShowRules">
+    <text class="rules-icon">📖</text>
+    <text class="rules-text">点菜七大规则</text>
+    <text class="rules-arrow">›</text>
+  </view>
+
+  <!-- 底部说明 -->
+  <view class="footer">
+    <text class="footer-text">基于社交礼仪与大众口味的科学点菜建议</text>
+  </view>
+</view>

@@ -1,0 +1,12 @@
+<!-- components/dish-card/dish-card.wxml -->
+<view class="dish-card" style="background:{{bgColor}}">
+  <view class="dish-top">
+    <text class="dish-emoji">{{emoji}}</text>
+    <text class="dish-label">{{label}}</text>
+  </view>
+  <view class="dish-bottom">
+    <view class="dish-btn minus {{count <= minCount ? 'disabled' : ''}}" bindtap="onMinus">−</view>
+    <text class="dish-count" style="color:{{color}}">{{count}}</text>
+    <view class="dish-btn plus" bindtap="onPlus">+</view>
+  </view>
+</view>

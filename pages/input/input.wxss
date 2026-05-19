@@ -1,0 +1,64 @@
+/* pages/input/input.wxss */
+.scene-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20rpx;
+  margin: 20rpx;
+  background: #FFF8F0;
+  border-radius: 12px;
+}
+
+.scene-tag-icon {
+  font-size: 36rpx;
+  margin-right: 12rpx;
+}
+
+.scene-tag-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #FF6B35;
+}
+
+.drinking-switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 24rpx 28rpx;
+  margin: 16rpx 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+
+.drinking-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.drinking-icon {
+  font-size: 40rpx;
+  margin-right: 16rpx;
+}
+
+.drinking-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.drinking-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.drinking-desc {
+  font-size: 12px;
+  color: #999999;
+  margin-top: 4rpx;
+}
+
+.btn-area {
+  padding: 40rpx 20rpx 20rpx;
+}

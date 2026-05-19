@@ -1,0 +1,56 @@
+/* pages/result/result.wxss */
+.result-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 20rpx 20rpx;
+}
+
+.result-emoji {
+  font-size: 56rpx;
+  line-height: 1.2;
+  margin-bottom: 12rpx;
+}
+
+.result-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.result-subtitle {
+  font-size: 13px;
+  color: #999999;
+  margin-top: 8rpx;
+}
+
+.dish-card-row {
+  display: flex;
+  justify-content: center;
+  padding: 0 12rpx;
+}
+
+.tips-section {
+  margin: 24rpx 20rpx 0;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+
+.tips-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 16rpx;
+}
+
+.tip-item {
+  font-size: 13px;
+  color: #666666;
+  line-height: 2;
+}
+
+.btn-area {
+  padding: 40rpx 20rpx 60rpx;
+}

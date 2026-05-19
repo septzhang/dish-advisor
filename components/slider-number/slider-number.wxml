@@ -1,0 +1,23 @@
+<!-- components/slider-number/slider-number.wxml -->
+<view class="slider-container">
+  <view class="slider-header">
+    <text class="slider-icon">{{icon}}</text>
+    <text class="slider-label">{{label}}</text>
+    <view class="stepper">
+      <view class="stepper-btn minus" bindtap="onMinus">−</view>
+      <text class="stepper-value">{{sliderValue}}</text>
+      <view class="stepper-btn plus" bindtap="onPlus">+</view>
+    </view>
+    <text class="slider-unit">{{unit}}</text>
+  </view>
+  <slider
+    class="slider-bar"
+    min="{{min}}"
+    max="{{max}}"
+    value="{{sliderValue}}"
+    activeColor="#FF6B35"
+    backgroundColor="#EEEEEE"
+    block-size="20"
+    bindchange="onSliderChange"
+  />
+</view>
